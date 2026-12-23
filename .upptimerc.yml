@@ -10,3 +10,4 @@ status-website:
   name: 午夜庄园状态
   introTitle: "**午夜庄园** 状态页"
   introMessage: 每5分钟自动检查，挂了开 Issue 报警。
+# setup trigger 2026-12-24
