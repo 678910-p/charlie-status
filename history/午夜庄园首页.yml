@@ -1,7 +1,7 @@
 url: https://charlie.go.altare.global/
-status: down
-code: 502
-responseTime: 16345
-lastUpdated: 2026-12-26T20:23:20.566Z
+status: up
+code: 200
+responseTime: 928
+lastUpdated: 2026-12-26T21:29:41.241Z
 startTime: 2026-12-23T16:15:01.196Z
 generator: Upptime <https://github.com/upptime/upptime>
