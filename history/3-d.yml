@@ -1,7 +1,7 @@
 url: https://charlie.go.altare.global/estate-app/
-status: up
-code: 200
-responseTime: 467
-lastUpdated: 2026-12-26T23:18:01.293Z
+status: down
+code: 502
+responseTime: 16331
+lastUpdated: 2026-12-27T00:13:22.018Z
 startTime: 2026-12-23T16:15:02.473Z
 generator: Upptime <https://github.com/upptime/upptime>
