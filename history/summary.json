@@ -4,20 +4,20 @@
     "url": "https://charlie.go.altare.global/",
     "icon": "https://icons.duckduckgo.com/ip3/charlie.go.altare.global.ico",
     "slug": "午夜庄园首页",
-    "status": "down",
-    "uptime": "95.40%",
-    "uptimeDay": "82.71%",
-    "uptimeWeek": "95.40%",
-    "uptimeMonth": "95.40%",
-    "uptimeYear": "95.40%",
-    "time": 6700,
-    "timeDay": 8443,
-    "timeWeek": 6700,
-    "timeMonth": 6700,
-    "timeYear": 6700,
+    "status": "up",
+    "uptime": "84.56%",
+    "uptimeDay": "41.23%",
+    "uptimeWeek": "84.56%",
+    "uptimeMonth": "84.56%",
+    "uptimeYear": "84.56%",
+    "time": 6397,
+    "timeDay": 7850,
+    "timeWeek": 6397,
+    "timeMonth": 6397,
+    "timeYear": 6397,
     "dailyMinutesDown": {
       "2026-12-26": 96,
-      "2026-12-27": 153
+      "2026-12-27": 847
     }
   },
   {
@@ -25,20 +25,20 @@
     "url": "https://charlie.go.altare.global/estate-app/",
     "icon": "https://icons.duckduckgo.com/ip3/charlie.go.altare.global.ico",
     "slug": "3-d",
-    "status": "down",
-    "uptime": "96.23%",
-    "uptimeDay": "85.84%",
-    "uptimeWeek": "96.23%",
-    "uptimeMonth": "96.23%",
-    "uptimeYear": "96.23%",
-    "time": 6006,
-    "timeDay": 8026,
-    "timeWeek": 6006,
-    "timeMonth": 6006,
-    "timeYear": 6006,
+    "status": "up",
+    "uptime": "85.30%",
+    "uptimeDay": "44.23%",
+    "uptimeWeek": "85.30%",
+    "uptimeMonth": "85.30%",
+    "uptimeYear": "85.30%",
+    "time": 5665,
+    "timeDay": 7508,
+    "timeWeek": 5665,
+    "timeMonth": 5665,
+    "timeYear": 5665,
     "dailyMinutesDown": {
       "2026-12-26": 95,
-      "2026-12-27": 109
+      "2026-12-27": 803
     }
   }
 ]
